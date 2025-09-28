@@ -1,0 +1,31 @@
+Handwritten Digit Classification Project
+
+1. Dataset: The project uses the MNIST dataset containing 60,000 training images and 10,000 testing images of handwritten digits (0–9).
+
+2. Model Architecture:
+   - Convolutional Neural Network (CNN) with multiple convolutional layers.
+   - Each convolutional layer is followed by ReLU activation and max pooling.
+   - Fully connected layers are used at the end with a softmax output layer.
+
+3. Preprocessing:
+   - Images are normalized to have pixel values in the range 0–1.
+   - Data augmentation can include rotations, shifts, and zooms to improve generalization.
+
+4. Training:
+   - Optimizer: Adam
+   - Loss: Categorical Crossentropy
+   - Epochs: 10–20
+   - Batch size: 128
+
+5. Evaluation:
+   - Accuracy on test set is measured.
+   - Confusion matrix is plotted to identify misclassifications.
+   - Misclassified images are saved for inspection.
+
+6. Artifacts:
+   - Trained model file (`digit_cnn.h5`)
+   - Accuracy and loss curves
+   - Classification report
+   - Confusion matrix
+   - Misclassified image examples
+   - Label map for digits (0–9)
